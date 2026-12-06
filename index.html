@@ -326,62 +326,62 @@
   </script>
 </head>
 
-<body class="bg-dark-900 text-gray-100 antialiased selection:bg-brand-500 selection:text-black">
+<body class="bg-dark-900 text-gray-100 antialiased selection:bg-brand-500 selection:text-black overflow-x-hidden">
 
   <!-- Sticky Notification / Badge Bar -->
   <div class="bg-gradient-to-r from-emerald-950 via-dark-800 to-emerald-950 border-b border-emerald-800/40 text-xs py-2 px-4 text-center text-emerald-300 flex items-center justify-center space-x-2">
-    <span class="inline-block w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
+    <span class="inline-block w-2 h-2 rounded-full bg-emerald-400 animate-ping shrink-0"></span>
     <span class="font-medium">📍 Hyderabad Region &bull; On-Site Engineering (Charminar, Banjara Hills, Begum Bazar, Secunderabad) &bull; Founder-Led AI Development</span>
   </div>
 
   <!-- Main Navigation -->
   <nav class="sticky top-0 z-50 glass-card border-b border-gray-800/80">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="flex items-center justify-between h-16">
+      <div class="flex items-center justify-between h-16 gap-3">
         <!-- Logo -->
-        <a href="#" class="flex items-center space-x-3">
-          <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-brand-500 to-emerald-700 flex items-center justify-center font-bold text-black text-xl shadow-lg shadow-emerald-900/50">
+        <a href="#" class="flex items-center space-x-2.5 shrink-0">
+          <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-brand-500 to-emerald-700 flex items-center justify-center font-bold text-black text-lg shadow-lg shadow-emerald-900/50 shrink-0">
             M
           </div>
-          <div>
-            <span class="text-xl font-bold tracking-tight text-white">MANOWER<span class="text-brand-500">.LABS</span></span>
-            <span class="block text-[10px] uppercase tracking-wider text-gray-400 font-semibold">AI Bots &bull; Custom Software &bull; Mobile Apps</span>
+          <div class="whitespace-nowrap">
+            <span class="text-lg sm:text-xl font-bold tracking-tight text-white">MANOWER<span class="text-brand-500">.LABS</span></span>
+            <span class="block text-[10px] uppercase tracking-wider text-gray-400 font-semibold">AI Bots &bull; Software &bull; Apps</span>
           </div>
         </a>
 
         <!-- Desktop Menu -->
-        <div class="hidden md:flex items-center space-x-8 text-sm font-medium text-gray-300">
-          <a href="#services" class="hover:text-brand-500 transition-colors">Solutions &amp; Agents</a>
-          <a href="#card-mobile-apps" class="hover:text-brand-500 transition-colors flex items-center space-x-1"><span>Flutter Mobile Apps</span></a>
-          <a href="#demos" class="hover:text-brand-500 transition-colors">Interactive Demos</a>
-          <a href="#privacy" class="hover:text-brand-500 transition-colors">Data Privacy</a>
-          <a href="#hyderabad" class="hover:text-brand-500 transition-colors">Hyderabad Region</a>
+        <div class="hidden lg:flex items-center space-x-4 xl:space-x-6 text-xs xl:text-sm font-medium text-gray-300 whitespace-nowrap">
+          <a href="#services" class="hover:text-brand-500 transition-colors">Solutions</a>
+          <a href="#card-mobile-apps" class="hover:text-brand-500 transition-colors">Flutter Apps</a>
+          <a href="#demos" class="hover:text-brand-500 transition-colors">Live Demos</a>
+          <a href="#privacy" class="hover:text-brand-500 transition-colors">Privacy</a>
+          <a href="#hyderabad" class="hover:text-brand-500 transition-colors">Hyderabad</a>
           <a href="#faq" class="hover:text-brand-500 transition-colors">FAQs</a>
-          <a href="llms.txt" target="_blank" rel="noopener" class="text-xs px-2.5 py-1 rounded-md bg-emerald-950/80 text-emerald-400 border border-emerald-800/80 hover:bg-emerald-900 transition-colors font-mono flex items-center space-x-1" title="Machine-readable context for LLMs (Perplexity, ChatGPT, Claude)"><span>🤖 llms.txt</span></a>
+          <a href="llms.txt" target="_blank" rel="noopener" class="text-xs px-2 py-1 rounded-md bg-emerald-950/80 text-emerald-400 border border-emerald-800/80 hover:bg-emerald-900 transition-colors font-mono inline-flex items-center" title="Machine-readable context for LLMs (Perplexity, ChatGPT, Claude)">🤖 llms.txt</a>
         </div>
 
         <!-- Action Buttons & 3-Dash Menu -->
-        <div class="flex items-center space-x-2 sm:space-x-3">
+        <div class="flex items-center space-x-2 shrink-0 whitespace-nowrap">
           <!-- AI Vector Search Trigger Button -->
-          <button id="vector-search-btn" onclick="toggleVectorSearchModal()" class="inline-flex items-center space-x-1.5 px-3 py-2 rounded-xl text-xs font-bold bg-gradient-to-r from-emerald-950/90 to-dark-800 hover:from-emerald-900/90 hover:to-dark-700 text-brand-300 border border-emerald-600/40 hover:border-brand-400 transition-all shadow-md active:scale-95 group" aria-label="Open AI Vector Search" title="Semantic Vector Search (Ctrl+K or ⌘K)">
-            <i data-lucide="sparkles" class="w-3.5 h-3.5 text-brand-400 group-hover:rotate-12 transition-transform"></i>
-            <span class="hidden sm:inline font-semibold">Vector Search</span>
-            <kbd class="hidden md:inline-block text-[10px] bg-black/50 text-emerald-400 px-1.5 py-0.5 rounded border border-emerald-800/60 font-mono">⌘K</kbd>
+          <button id="vector-search-btn" onclick="toggleVectorSearchModal()" class="inline-flex items-center space-x-1.5 px-2.5 py-2 rounded-xl text-xs font-bold bg-gradient-to-r from-emerald-950/90 to-dark-800 hover:from-emerald-900/90 hover:to-dark-700 text-brand-300 border border-emerald-600/40 hover:border-brand-400 transition-all shadow-md active:scale-95 group" aria-label="Open AI Vector Search" title="Semantic Vector Search (Ctrl+K or ⌘K)">
+            <i data-lucide="sparkles" class="w-3.5 h-3.5 text-brand-400 group-hover:rotate-12 transition-transform shrink-0"></i>
+            <span class="hidden sm:inline font-semibold">Search</span>
+            <kbd class="hidden xl:inline-block text-[10px] bg-black/50 text-emerald-400 px-1.5 py-0.5 rounded border border-emerald-800/60 font-mono">⌘K</kbd>
           </button>
 
           <!-- 3-Dash Quick Solutions & Demos Trigger Button -->
-          <button id="quick-menu-btn" onclick="toggleQuickDrawer()" class="inline-flex items-center space-x-2 px-3 py-2 rounded-xl text-xs font-bold bg-gray-800/95 hover:bg-gray-700 text-brand-400 border border-gray-700 hover:border-brand-500/60 transition-all shadow-md active:scale-95 group" aria-label="Open Quick Solutions Drawer" title="Click to view all solutions in short &amp; jump below">
-            <i data-lucide="menu" class="w-4 h-4 text-brand-500 group-hover:rotate-90 transition-transform"></i>
-            <span class="font-semibold text-gray-200 hidden sm:inline">Quick Solutions</span>
-            <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+          <button id="quick-menu-btn" onclick="toggleQuickDrawer()" class="inline-flex items-center space-x-1.5 px-2.5 py-2 rounded-xl text-xs font-bold bg-gray-800/95 hover:bg-gray-700 text-brand-400 border border-gray-700 hover:border-brand-500/60 transition-all shadow-md active:scale-95 group" aria-label="Open Quick Solutions Drawer" title="Click to view all solutions in short &amp; jump below">
+            <i data-lucide="menu" class="w-4 h-4 text-brand-500 group-hover:rotate-90 transition-transform shrink-0"></i>
+            <span class="font-semibold text-gray-200 hidden sm:inline">Menu</span>
+            <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
           </button>
 
-          <a href="mailto:manower35@gmail.com" class="hidden md:inline-flex items-center space-x-1.5 px-3 py-2 rounded-lg text-xs font-semibold text-gray-300 hover:text-white hover:bg-gray-800 transition-colors border border-gray-800">
+          <a href="mailto:manower35@gmail.com" class="hidden xl:inline-flex items-center space-x-1.5 px-2.5 py-2 rounded-lg text-xs font-semibold text-gray-300 hover:text-white hover:bg-gray-800 transition-colors border border-gray-800">
             <i data-lucide="mail" class="w-3.5 h-3.5 text-brand-500"></i>
             <span>Email</span>
           </a>
-          <a href="https://wa.me/917065915814?text=Hi%20Manower%20Labs,%20I%20want%20to%20ask%20about%20smart%20AI%20bots%20and%20custom%20software%20for%20my%20business." target="_blank" rel="noopener" class="inline-flex items-center space-x-1.5 sm:space-x-2 bg-brand-500 hover:bg-brand-600 text-black font-semibold text-xs sm:text-sm px-3 sm:px-4 py-2 sm:py-2.5 rounded-lg shadow-md transition-all hover:scale-105">
-            <i data-lucide="message-square" class="w-4 h-4"></i>
+          <a href="https://wa.me/917065915814?text=Hi%20Manower%20Labs,%20I%20want%20to%20ask%20about%20smart%20AI%20bots%20and%20custom%20software%20for%20my%20business." target="_blank" rel="noopener" class="inline-flex items-center space-x-1.5 bg-brand-500 hover:bg-brand-600 text-black font-semibold text-xs px-3 py-2 rounded-lg shadow-md transition-all hover:scale-105">
+            <i data-lucide="message-square" class="w-3.5 h-3.5 shrink-0"></i>
             <span>WhatsApp</span>
           </a>
         </div>
@@ -588,7 +588,7 @@
         </div>
 
         <!-- Suggestion Chips -->
-        <div class="px-4 py-2.5 bg-dark-800/60 border-b border-gray-800 flex items-center space-x-2 overflow-x-auto text-xs">
+        <div class="px-4 py-2.5 bg-dark-800/60 border-b border-gray-800 flex flex-wrap items-center gap-1.5 text-xs">
           <span class="text-gray-400 shrink-0 text-[11px] font-semibold">Try:</span>
           <button onclick="runSampleSearch('Charminar and Banjara Hills on-site visit')" class="px-2.5 py-1 rounded-lg bg-gray-800/90 hover:bg-emerald-950/80 hover:text-brand-300 hover:border-brand-500/50 border border-gray-700 text-gray-300 shrink-0 transition-colors">
             Charminar &amp; Banjara Hills

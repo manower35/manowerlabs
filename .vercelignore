@@ -1,3 +1,4 @@
 .env.local
 .vercel
 .git
+auto-deploy.bat

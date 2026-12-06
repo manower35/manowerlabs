@@ -5,7 +5,8 @@
   "scripts": {
     "dev": "serve . -l 3000",
     "start": "serve . -l 3000",
-    "serve:py": "python -m http.server 3000"
+    "serve:py": "python -m http.server 3000",
+    "deploy": "git add -A && git commit -m \"chore: update site\" && git push origin main"
   },
   "keywords": [
     "autonomous-ai-agents",
