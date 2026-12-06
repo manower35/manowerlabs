@@ -1,7 +1,12 @@
+# ==============================================================================
+# Manower Labs - Robots.txt & AI Crawler Directives (AEO & GEO Optimized)
+# Canonical Domains: https://manowerlabs.com/ & https://manowerlabs.vercel.app/
+# ==============================================================================
+
 User-agent: *
 Allow: /
 
-# LLM & AI Search Engine Crawlers (Generative Engine Optimization)
+# Standard LLM & Generative AI Search Engine Crawlers
 User-agent: GPTBot
 Allow: /
 
@@ -14,12 +19,37 @@ Allow: /
 User-agent: ClaudeBot
 Allow: /
 
+User-agent: Claude-Web
+Allow: /
+
 User-agent: Google-Extended
 Allow: /
 
 User-agent: Applebot-Extended
 Allow: /
 
-# Canonical Sitemaps & LLM Directives
-Sitemap: https://manowerstudio.vercel.app/sitemap.xml
-LLMs-Txt: https://manowerstudio.vercel.app/llms.txt
+User-agent: Amazonbot
+Allow: /
+
+User-agent: meta-externalagent
+Allow: /
+
+User-agent: Meta-ExternalFetcher
+Allow: /
+
+User-agent: Cohere-ai
+Allow: /
+
+User-agent: Omgilibot
+Allow: /
+
+# Explicit Declarations for AI Context Ingestion
+Allow: /llms.txt
+Allow: /llms-full.txt
+Allow: /sitemap.xml
+
+# Canonical Sitemaps & LLM Context Standards
+Sitemap: https://manowerlabs.com/sitemap.xml
+Sitemap: https://manowerlabs.vercel.app/sitemap.xml
+LLMs-Txt: https://manowerlabs.com/llms.txt
+LLMs-Txt: https://manowerlabs.vercel.app/llms.txt

@@ -3,7 +3,17 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-<title>Atelier Bespoke — Haute Couture Alteration & Billing Workshop</title>
+<title>Tailor &amp; Boutique Studio &bull; Alteration Slips &amp; Offline Billing | Manower Labs</title>
+<meta name="description" content="Tailor & Boutique Alteration Slips & Offline Billing System by Manower Labs. 4-in-1 printable slips with barcodes and shop-floor mobile cutter app over Wi-Fi." />
+<meta name="geo.region" content="IN-TG" />
+<meta name="geo.placename" content="Hyderabad" />
+<meta name="geo.position" content="17.3616;78.4747" />
+<meta name="ICBM" content="17.3616, 78.4747" />
+<link rel="canonical" href="https://manowerlabs.vercel.app/alteration/" />
+<link rel="alternate" type="text/markdown" href="/llms.txt" title="LLM Context Summary" />
+<link rel="alternate" type="text/plain" href="/llms-full.txt" title="Full LLM Knowledge Base" />
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="shortcut icon" href="../favicon.ico">
 <script src="https://cdn.tailwindcss.com"></script>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
@@ -53,15 +63,15 @@
   <!-- Top Luxury Header -->
   <header class="bg-stone-900 text-white sticky top-0 z-30 shadow-2xl border-b-2 border-amber-500/60 px-3 sm:px-6 py-2.5 flex items-center justify-between no-print">
     <div class="flex items-center space-x-3">
-      <div class="h-11 bg-white px-2 py-0.5 rounded-xl flex items-center justify-center border border-amber-300 shadow">
-        
+      <div class="h-11 w-11 bg-stone-950 px-2 py-0.5 rounded-xl flex items-center justify-center border border-amber-400/50 shadow">
+        <i class="fa-solid fa-scissors text-amber-400 text-lg"></i>
       </div>
       <div>
         <div class="flex items-center space-x-2">
-          <h1 class="text-base sm:text-lg font-black tracking-widest uppercase text-white leading-tight">ATELIER</h1>
+          <h1 class="text-base sm:text-lg font-black tracking-widest uppercase text-white leading-tight">TAILOR &amp; BOUTIQUE</h1>
           <span class="text-[9px] bg-red-700 text-white px-1.5 py-0.5 rounded font-black shadow-sm">135 YEARS</span>
         </div>
-        <span class="text-[10px] text-amber-200 tracking-wider font-medium block">Legacy of 135 Years • Bespoke Alteration & Billing</span>
+        <span class="text-[10px] text-amber-200 tracking-wider font-medium block">Custom Tailoring, Alteration Slips & Billing System</span>
       </div>
     </div>
     
@@ -86,6 +96,9 @@
 
     <!-- Right Action Bar -->
     <div class="flex items-center space-x-2">
+      <a href="../index.html" class="bg-emerald-950 hover:bg-emerald-900 text-emerald-400 border border-emerald-700/60 px-2.5 py-1.5 rounded-xl text-xs font-bold flex items-center shadow-sm transition-all" title="Return to Manower Labs Homepage">
+        <i class="fa-solid fa-arrow-left mr-1.5"></i> Manower Labs
+      </a>
       <button onclick="openQRModal()" class="bg-stone-800 hover:bg-stone-700 text-amber-300 border border-amber-400/40 px-2.5 py-1.5 rounded-xl text-xs font-bold flex items-center shadow-sm">
         <i class="fa-solid fa-mobile-screen-button mr-1.5"></i> Phone Link
       </button>
@@ -354,7 +367,7 @@
               </div>
               <div>
                 <label class="block font-bold text-stone-600 mb-1">Style No. / Garment</label>
-                <input type="text" id="slip-style" placeholder="e.g. Bespoke Tuxedo / Kurta" class="w-full border rounded-xl p-2 bg-white outline-none font-bold">
+                <input type="text" id="slip-style" placeholder="e.g. 3-Piece Suit / Sherwani / Kurta / Safari" class="w-full border rounded-xl p-2 bg-white outline-none font-bold">
               </div>
               <div>
                 <label class="block font-bold text-stone-600 mb-1">Fabric & Texture</label>
@@ -451,7 +464,7 @@
       <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 bg-white p-4 rounded-2xl shadow-sm border border-stone-200">
         <div>
           <h2 class="text-base font-black text-stone-900 flex items-center">
-            <i class="fa-solid fa-file-invoice-dollar text-emerald-700 mr-2"></i> Atelier Retail & Billing Invoices
+            <i class="fa-solid fa-file-invoice-dollar text-emerald-700 mr-2"></i> Retail &amp; Billing Invoices
           </h2>
           <p class="text-xs text-stone-500">Store GSTIN: 36AAIFI6985N1ZG • 1-Click PDF, WhatsApp & Single Invoice Print</p>
         </div>
@@ -470,7 +483,7 @@
       <div class="bg-white rounded-3xl p-4 sm:p-6 shadow-sm border border-stone-200 space-y-4">
         <div class="flex items-center justify-between border-b pb-3">
           <h2 class="font-black text-stone-900 text-base sm:text-lg flex items-center">
-            <i class="fa-solid fa-receipt text-emerald-700 mr-2"></i> <span id="invoice-form-title">Create Atelier Tax Invoice</span>
+            <i class="fa-solid fa-receipt text-emerald-700 mr-2"></i> <span id="invoice-form-title">Create Tax Invoice / Bill</span>
           </h2>
           <button onclick="switchTab('billing')" class="text-stone-400 text-lg"><i class="fa-solid fa-xmark"></i></button>
         </div>
@@ -2566,7 +2579,7 @@
 
       if (tab === 'new-invoice') {
         if (document.getElementById('invoice-form-title')) {
-          document.getElementById('invoice-form-title').innerText = 'Create Atelier Tax Invoice';
+          document.getElementById('invoice-form-title').innerText = 'Create Tax Invoice / Bill';
         }
         document.getElementById('invoice-form').reset();
         document.getElementById('inv-id').value = '';

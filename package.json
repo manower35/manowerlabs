@@ -1,0 +1,25 @@
+{
+  "name": "manowerlabs.com",
+  "version": "1.0.0",
+  "description": "Manower Labs — Autonomous AI Agents, Custom Business Software & Mobile Apps",
+  "scripts": {
+    "dev": "serve . -l 3000",
+    "start": "serve . -l 3000",
+    "serve:py": "python -m http.server 3000"
+  },
+  "keywords": [
+    "autonomous-ai-agents",
+    "custom-business-software",
+    "mobile-application-development",
+    "flutter",
+    "flutter-mobile-apps",
+    "hyderabad",
+    "whatsapp-automation",
+    "logistics-tracking"
+  ],
+  "author": "Manower Labs",
+  "license": "ISC",
+  "devDependencies": {
+    "serve": "^14.2.4"
+  }
+}

@@ -1,69 +1,82 @@
-# Manower Labs — Autonomous AI Agents & Custom Business Systems
+# Manower Labs (manowerlabs.com)
 
-Modern B2B autonomous AI agents & business operations software website, engineered for **Modern Technical SEO**, **Local Geo-Targeting (Hyderabad & Telangana)**, and **LLM / AI Search Engine Optimization (GEO)**.
+Autonomous AI Agents, Custom Business Software & Mobile Applications — Built for wholesale, retail, and commercial operations across the Hyderabad Region & Telangana.
+
+Live URL: [https://manowerlabs.vercel.app/](https://manowerlabs.vercel.app/)
 
 ---
 
-## 🚀 2-Minute Deployment to GitHub & Vercel
+## 📁 Repository Structure
 
-### Step 1: Initialize Git and Commit
-Open terminal in your project directory and run:
-
-```bash
-git add .
-git commit -m "feat: upgrade brand to Manower Labs with Autonomous AI Agents"
+```
+manowerlabs.com/
+├── index.html                   # Main Landing Page (Tailwind CSS, Lucide icons, 5 interactive demos)
+├── robots.txt                   # Search & AI crawler directives (GPTBot, ClaudeBot, Perplexity)
+├── sitemap.xml                  # XML Sitemap for search engines
+├── llms.txt                     # Standard LLM context summary for AI search engines
+├── llms-full.txt                # Full technical documentation for AI engines
+├── vercel.json                  # Edge routing, clean URLs, CORS & security headers
+├── package.json                 # Scripts for local development
+├── favicon.svg                  # Modern vector favicon (glowing emerald M)
+├── favicon.ico / favicon.png    # Standard web favicons
+├── logo.png                     # High-resolution 512x512 logo
+└── alteration/                  # Atelier Bespoke Tailoring & Alteration Suite
+    ├── index.html               # Desktop Atelier ERP (Local-first, customer DB, 4-in-1 slips)
+    └── mobile_app.html          # Mobile Cutter PWA (Shop-floor cutter app over Wi-Fi)
 ```
 
-### Step 2: Push to GitHub
-1. Create a new repository on [GitHub](https://github.com/new) named `manowerlabs` (or `manowerstudio`).
-2. Link your local repo and push:
+---
 
+## 🚀 Running Locally
+
+You can preview the website locally using any of the following methods:
+
+### Option 1: Python (Built-in)
 ```bash
-git branch -M main
-git remote add origin https://github.com/YOUR_GITHUB_USERNAME/manowerlabs.git
-git push -u origin main
+python -m http.server 3000
+```
+Open [http://localhost:3000](http://localhost:3000) in your browser.
+
+### Option 2: Node.js / npx
+```bash
+npx serve . -l 3000
 ```
 
-### Step 3: Deploy on Vercel
-1. Go to [Vercel](https://vercel.com/) and log in with your GitHub account.
-2. Click **"Add New..."** &rarr; **"Project"**.
-3. Select your repository from your GitHub list.
-4. Leave all build settings default (Framework Preset: *Other*, Root Directory: `./`).
-5. Click **Deploy**.
+---
 
-The website is live worldwide on a secure `https://manowerlabs.vercel.app` domain with instant global CDN caching and automatic HTTPS.
+## 🌐 Connecting Custom Domain (`manowerlabs.com`) on Vercel
+
+To point your custom domain `manowerlabs.com` to your live Vercel deployment:
+
+1. Open your **Vercel Dashboard** &rarr; Select the `manowerlabs` project &rarr; **Settings** &rarr; **Domains**.
+2. Add:
+   - `manowerlabs.com`
+   - `www.manowerlabs.com`
+3. In your DNS Registrar (GoDaddy, Namecheap, Cloudflare, Hostinger, etc.), add the following DNS records:
+
+| Type | Name / Host | Value / Target | TTL |
+| :--- | :--- | :--- | :--- |
+| **A** | `@` (or leave empty) | `76.76.21.21` | Automatic / 3600 |
+| **CNAME** | `www` | `cname.vercel-dns.com` | Automatic / 3600 |
+
+Vercel will automatically provision a free SSL certificate once DNS propagates (typically within 5–15 minutes).
 
 ---
 
-## 📞 Direct Inquiries & Contact
+## 🛠️ Interactive Sandboxes & Core Capabilities
 
-- Official WhatsApp Consultation: **`+91 70659 15814`** (`917065915814`)
-- Direct Email: **`manower35@gmail.com`**
-- Direct Web Booking: [manowerlabs.vercel.app](https://manowerlabs.vercel.app)
-
----
-
-## 🔍 Search & AI Optimization Features
-
-### 1. Modern Technical SEO
-- Semantic HTML5 with clean heading hierarchy.
-- OpenGraph and Twitter Card social preview tags for rich sharing on WhatsApp and social media.
-- `sitemap.xml` ready for Google Search Console submission.
-
-### 2. Local Geo-SEO (Hyderabad & Regional Markets)
-- Hyderabad geographic coordinates (`17.385044, 78.486671`) and `geo.region: IN-TG`.
-- Schema.org `ProfessionalService` structured data linking Manower Labs to Hyderabad commercial hubs (Begum Bazar, Secunderabad, KPHB, Madhapur, Gachibowli) while declaring global remote service capability.
-
-### 3. LLM & Generative Engine Optimization (GEO)
-- `llms.txt` and `llms-full.txt` files compliant with the open standard for AI web crawlers (PerplexityBot, GPTBot, ClaudeBot).
-- JSON-LD `FAQPage` and `SoftwareApplication` structured schemas that AI models extract directly for conversational answers.
-
-### 4. Interactive Live Demos & Prototypes
-- **Grocery & FMCG WhatsApp Autonomous Sales Agent**: 24/7 Kirana & wholesale order-intake simulator with Hinglish/voice note parsing, SKU matching, wholesale pricing, and dynamic UPI QR code generator.
-- **Logistics & QR Lorry Receipt Tracker**: Real-time dispatch simulator with phone camera scan emulation.
-- **WhatsApp Catalog Collage Engine**: Automated 5-in-1 category bundles and 3:4 HD status collages.
-- **Customer Auto-Lookup Sandbox**: Sub-second search across thousands of customer records and OCR records.
-- `/alteration/`: Live Bespoke Tailoring, Alteration & Billing Workshop ERP.
-- `/alteration/mobile_app.html`: Mobile shop-floor cutter and master tailor job-sheet PWA.
-- **Quick-Jump 3-Dash Menu**: Responsive top navigation drawer providing short, instant preview cards and 1-click deep-dive fetching for all modules and live sandboxes.
-- Zero backend dependencies required for web viewing; utilizes local storage and synthetic sample data.
+1. **Flutter Mobile Apps for B2B Wholesale Garments & Trade (Android & iOS)**:
+   - Built with Google Flutter & Dart 3: designed specifically for cloth merchants, garment wholesalers, and textile distributors.
+   - Features garment set/bale ratio ordering (M-L-XL sets, color bundles), offline retailer credit khata balances, godown bale packing slips, and transport LR bilty tracking.
+   - 100% source code ownership with ₹0 monthly recurring license fees.
+2. **Grocery & FMCG WhatsApp Autonomous Sales Agent**:
+   - 24/7 order intake simulator handling voice notes, Hinglish text, and handwritten notebook slips.
+   - Dynamic SKU mapping, inventory verification, GST computation, tier discounting, and UPI QR code generation.
+3. **Logistics & QR Tracker**:
+   - Real-time LR bilty status updates via simulated camera scans (`Reached Hub`, `Out for Delivery`, `Delivered with POD`).
+4. **WhatsApp Catalog Collage**:
+   - 5-in-1 wholesale bundles, 3:4 HD status collages, and 1-column mobile catalogs.
+5. **Desktop Customer Auto-Lookup**:
+   - Sub-millisecond filterable ledger simulator across customer and retail records.
+6. **Bespoke Tailoring ERP (`/alteration/`)**:
+   - Full-featured Atelier operations software with 4-in-1 printable alteration slips and mobile shop-floor cutter app over Wi-Fi.
