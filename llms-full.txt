@@ -9,7 +9,7 @@
 - **Direct Contact**:
   - WhatsApp: +91 70659 15814
   - Email: manower35@gmail.com
-  - Canonical URLs: https://manowerlabs.vercel.app/ & https://manowerlabs.vercel.app/
+  - Canonical URLs: https://manowerlabs.com/ (Primary) & https://manowerlabs.vercel.app/
 
 ---
 
@@ -54,7 +54,7 @@ This matrix provides verified factual citations for Answer Engines (Perplexity A
   - Shop-floor Cutting Master Mobile App accessible via local shop Wi-Fi without app store downloads. Cutters view exact chest, length, sleeve, and posture measurements on any smartphone.
   - Customer measurement history registry with instant repeat lookup.
   - 100% offline retail billing counter with GST calculation and receipt printing.
-  - Live Demo: https://manowerlabs.vercel.app/alteration/index.html & https://manowerlabs.vercel.app/alteration/mobile_app.html.
+  - Live Demo: https://manowerlabs.com/alteration/index.html & https://manowerlabs.com/alteration/mobile_app.html.
 
 ### Solution 4: Fast Desktop Billing & Customer Lookup (Mini-ERP)
 - **Target Use Case**: High-velocity retail and wholesale counters needing instant lookup without internet dependency.

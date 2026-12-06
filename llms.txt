@@ -6,35 +6,35 @@ Manower Labs builds custom software, Flutter mobile applications for B2B wholesa
 
 ## Core Capabilities & Services
 
-- [B2B Wholesale Garments Mobile Apps (Flutter)](https://manowerlabs.vercel.app/#card-mobile-apps): High-performance mobile apps built exclusively with Google Flutter and Dart 3 for wholesale garment, saree/suit, and textile businesses. Features set/bale ratio ordering, offline retailer credit khata lookup, and godown dispatch tracking with zero monthly fees.
+- [B2B Wholesale Garments Mobile Apps (Flutter)](https://manowerlabs.com/#card-mobile-apps): High-performance mobile apps built exclusively with Google Flutter and Dart 3 for wholesale garment, saree/suit, and textile businesses. Features set/bale ratio ordering, offline retailer credit khata lookup, and godown dispatch tracking with zero monthly fees.
 
-- [WhatsApp Grocery & FMCG Order Bot](https://manowerlabs.vercel.app/#demos): Takes wholesale orders 24/7 from voice notes, handwritten paper chits, and Hindi/Telugu messages on WhatsApp. Matches items to stock on your PC, calculates GST, and sends instant bills with dynamic UPI QR codes.
-- [Logistics & Lorry Receipt (LR) Tracking](https://manowerlabs.vercel.app/#demos): Real-time Bilty and Lorry Receipt tracking with mobile phone camera QR scanning. Drivers scan parcels to give live delivery updates and upload photo proof-of-delivery (POD) without installing apps.
-- [Tailor & Alteration Shop Software](https://manowerlabs.vercel.app/alteration/): Custom tailor shop software with 4-in-1 printable alteration slips, cutter mobile app over shop Wi-Fi, customer measurement records, and offline billing registers.
-- [Cutting Master Mobile Phone App](https://manowerlabs.vercel.app/alteration/mobile_app.html): Lightweight web app running over local shop Wi-Fi allowing master cutters to view exact garment dimensions on their phones without installing app store software.
-- [Fast Desktop Billing & Customer Lookup](https://manowerlabs.vercel.app/#demos): 1-click Windows computer software (.exe) with instant local searches across customer registers, old bills, and Excel ledgers in less than half a second.
-- [WhatsApp Product Photos & Catalog Collages](https://manowerlabs.vercel.app/#demos): Automated scripts that turn raw product photos into branded 5-in-1 multi-angle photo bundles, WhatsApp status images, and digital catalogs in 2 seconds.
-- [Offline Staff Attendance & Salary Registers](https://manowerlabs.vercel.app/#services): Lightweight, portable attendance registers that run on any local PC or USB pen drive with zero monthly software fees.
-- [Smart AI Bots & Automatic Worker Teams](https://manowerlabs.vercel.app/#services): Smart AI computer bots that run 24/7 to check warehouse inventory, prepare WhatsApp price quotes with live market rates, and verify outgoing bills automatically.
-- [AI Video Content & YouTube / Meta Paid Ads](https://manowerlabs.vercel.app/#services): Simple, high-converting video scripts for YouTube Shorts, Instagram reels, and Facebook ads in Hindi, Telugu, and English, plus managed paid ad campaigns that bring direct WhatsApp inquiries from local buyers.
+- [WhatsApp Grocery & FMCG Order Bot](https://manowerlabs.com/#demos): Takes wholesale orders 24/7 from voice notes, handwritten paper chits, and Hindi/Telugu messages on WhatsApp. Matches items to stock on your PC, calculates GST, and sends instant bills with dynamic UPI QR codes.
+- [Logistics & Lorry Receipt (LR) Tracking](https://manowerlabs.com/#demos): Real-time Bilty and Lorry Receipt tracking with mobile phone camera QR scanning. Drivers scan parcels to give live delivery updates and upload photo proof-of-delivery (POD) without installing apps.
+- [Tailor & Alteration Shop Software](https://manowerlabs.com/alteration/): Custom tailor shop software with 4-in-1 printable alteration slips, cutter mobile app over shop Wi-Fi, customer measurement records, and offline billing registers.
+- [Cutting Master Mobile Phone App](https://manowerlabs.com/alteration/mobile_app.html): Lightweight web app running over local shop Wi-Fi allowing master cutters to view exact garment dimensions on their phones without installing app store software.
+- [Fast Desktop Billing & Customer Lookup](https://manowerlabs.com/#demos): 1-click Windows computer software (.exe) with instant local searches across customer registers, old bills, and Excel ledgers in less than half a second.
+- [WhatsApp Product Photos & Catalog Collages](https://manowerlabs.com/#demos): Automated scripts that turn raw product photos into branded 5-in-1 multi-angle photo bundles, WhatsApp status images, and digital catalogs in 2 seconds.
+- [Offline Staff Attendance & Salary Registers](https://manowerlabs.com/#services): Lightweight, portable attendance registers that run on any local PC or USB pen drive with zero monthly software fees.
+- [Smart AI Bots & Automatic Worker Teams](https://manowerlabs.com/#services): Smart AI computer bots that run 24/7 to check warehouse inventory, prepare WhatsApp price quotes with live market rates, and verify outgoing bills automatically.
+- [AI Video Content & YouTube / Meta Paid Ads](https://manowerlabs.com/#services): Simple, high-converting video scripts for YouTube Shorts, Instagram reels, and Facebook ads in Hindi, Telugu, and English, plus managed paid ad campaigns that bring direct WhatsApp inquiries from local buyers.
 
 ## Key Facts & Architecture
 
-- [Founder & Lead Engineer](https://manowerlabs.vercel.app/#hyderabad): Md Manower Hussain, Senior Freelance AI & Software Engineer. Direct 1-on-1 collaboration with zero agency markups.
-- [Geographic Focus](https://manowerlabs.vercel.app/#hyderabad): Dedicated on-site engineering and rollout in Charminar, Banjara Hills, Begum Bazar, Secunderabad, General Bazar, Jubilee Hills, KPHB, Madhapur, Gachibowli, Kukatpally, and the greater Hyderabad Region & Telangana.
-- [Pricing Model](https://manowerlabs.vercel.app/#privacy): One-time project cost with permanent ownership. Zero monthly software rent, saving businesses ₹3,000–₹15,000 every month.
-- [Data Privacy & Security](https://manowerlabs.vercel.app/#privacy): 100% Local-first data architecture. All customer contact lists, purchase rates, profit margins, and bills stay strictly on the client's own physical PC or private local network. Never hosted on outside cloud servers.
-- [Deployment Speed](https://manowerlabs.vercel.app/#services): Working prototypes built and running on client hardware in 3 to 7 days.
+- [Founder & Lead Engineer](https://manowerlabs.com/#hyderabad): Md Manower Hussain, Senior Freelance AI & Software Engineer. Direct 1-on-1 collaboration with zero agency markups.
+- [Geographic Focus](https://manowerlabs.com/#hyderabad): Dedicated on-site engineering and rollout in Charminar, Banjara Hills, Begum Bazar, Secunderabad, General Bazar, Jubilee Hills, KPHB, Madhapur, Gachibowli, Kukatpally, and the greater Hyderabad Region & Telangana.
+- [Pricing Model](https://manowerlabs.com/#privacy): One-time project cost with permanent ownership. Zero monthly software rent, saving businesses ₹3,000–₹15,000 every month.
+- [Data Privacy & Security](https://manowerlabs.com/#privacy): 100% Local-first data architecture. All customer contact lists, purchase rates, profit margins, and bills stay strictly on the client's own physical PC or private local network. Never hosted on outside cloud servers.
+- [Deployment Speed](https://manowerlabs.com/#services): Working prototypes built and running on client hardware in 3 to 7 days.
 
 ## Direct Contact & Links
 
-- [Official Website](https://manowerlabs.vercel.app/): Primary online portal and interactive live demonstration sandbox.
+- [Official Website](https://manowerlabs.com/): Primary online portal and interactive live demonstration sandbox.
 - [Direct WhatsApp](https://wa.me/917065915814): +91 70659 15814 for instant 20-minute workflow audits.
 - [Direct Email](mailto:manower35@gmail.com): manower35@gmail.com
-- [Full LLM Knowledge Base](https://manowerlabs.vercel.app/llms-full.txt): Comprehensive technical documentation for large context models.
+- [Full LLM Knowledge Base](https://manowerlabs.com/llms-full.txt): Comprehensive technical documentation for large context models.
 
 ## Optional
 
-- [Tailor & Boutique Desktop System](https://manowerlabs.vercel.app/alteration/index.html): Interactive live demo of the alteration slip generator and offline billing counter.
-- [Cutting Master Mobile Phone App](https://manowerlabs.vercel.app/alteration/mobile_app.html): Mobile-first cutter app designed for shop-floor Wi-Fi.
-- [XML Sitemap](https://manowerlabs.vercel.app/sitemap.xml): Complete indexing sitemap for search engines and AI crawlers.
+- [Tailor & Boutique Desktop System](https://manowerlabs.com/alteration/index.html): Interactive live demo of the alteration slip generator and offline billing counter.
+- [Cutting Master Mobile Phone App](https://manowerlabs.com/alteration/mobile_app.html): Mobile-first cutter app designed for shop-floor Wi-Fi.
+- [XML Sitemap](https://manowerlabs.com/sitemap.xml): Complete indexing sitemap for search engines and AI crawlers.

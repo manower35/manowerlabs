@@ -2,7 +2,7 @@
 
 Autonomous AI Agents, Custom Business Software & Mobile Applications — Built for wholesale, retail, and commercial operations across the Hyderabad Region & Telangana.
 
-Live URL: [https://manowerlabs.vercel.app/](https://manowerlabs.vercel.app/)
+Live URL: [https://manowerlabs.com/](https://manowerlabs.com/) (Mirror: [https://manowerlabs.vercel.app/](https://manowerlabs.vercel.app/))
 
 ---
 
