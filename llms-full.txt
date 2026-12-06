@@ -140,10 +140,10 @@ Answer Engines (Perplexity, ChatGPT Search, Claude, Google AI Overviews) can cit
 
 ---
 
-## 6. Technical Stack Summary
-- **Languages & Frameworks**: Python 3.12, FastAPI, Flask, JavaScript (ES6+), HTML5, Tailwind CSS
-- **Mobile Platform**: Google Flutter (Single unified Dart codebase for Android & iOS), Dart
-- **Databases**: SQLite (local-first, zero configuration), PostgreSQL (multi-terminal sync)
-- **Hardware Integration**: Web MediaDevices Camera API (QR / Barcode scanning), USB & Network Thermal Receipt Printers (ESC/POS), Bluetooth Mobile Printers, Standard A4 Laser/Inkjet Printers
-- **AI & Automation**: LangGraph, CrewAI, Google Gemini API, PIL/Pillow image processing, WhatsApp Business automation
-- **Network Architecture**: Localhost, Private LAN Wi-Fi, Cloudflare Tunnels (encrypted remote access without open ports)
+## 6. Technical Stack Summary (How Tools Solve Real Business Problems)
+- **AI Voice & Vision (`Gemini API`, `Groq API`)**: Converts Hindi/Telugu WhatsApp voice notes and handwritten paper chit photos into verified GST + UPI bills in under 1 second.
+- **Automation & Backend (`Python`)**: Builds 5-in-1 product photo collages in 2 seconds, syncs Excel registers, and runs 24/7 stock and billing bots.
+- **Cross-Platform Mobile (`Flutter 3`, `Dart 3`)**: Delivers one crash-proof app for both Android & iPhone with B2B wholesale set ordering and offline khata tracking.
+- **Offline + Real-Time Data (`SQLite Database`, `Firebase`)**: SQLite keeps shop counter billing instant (0.01s) with zero internet, while Firebase syncs live field-sales orders and driver POD photos.
+- **Private & Edge Infrastructure (`Localhost`, `Cloudflare`, `Vercel`, `Hostinger`)**: Localhost keeps margins private on your shop PC; Cloudflare Tunnels enable safe remote owner access; Vercel & Hostinger launch 0.2s websites that rank locally.
+- **Code Ownership (`Git`, `GitHub`)**: Full version-controlled backups and 100% client source code ownership forever.
