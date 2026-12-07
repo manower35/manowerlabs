@@ -643,107 +643,6 @@
     </div>
   </div>
 
-
-  <!-- 1-Click Flutter & Dart Short Explainer Modal -->
-  <div id="flutter-explainer-modal" class="fixed inset-0 z-50 bg-black/85 backdrop-blur-md hidden transition-opacity duration-200">
-    <div class="max-w-2xl mx-auto px-4 py-8 sm:py-16 h-full flex flex-col justify-center">
-      <div class="glass-card rounded-2xl border border-blue-500/50 shadow-2xl shadow-blue-950/80 overflow-hidden flex flex-col max-h-[90vh]">
-        
-        <!-- Header -->
-        <div class="p-5 border-b border-gray-800 flex items-center justify-between bg-dark-900/90">
-          <div class="flex items-center space-x-3">
-            <div class="w-10 h-10 rounded-xl bg-blue-500/20 text-blue-400 border border-blue-500/30 flex items-center justify-center font-bold">
-              <i data-lucide="smartphone" class="w-5 h-5"></i>
-            </div>
-            <div>
-              <span class="text-[10px] uppercase tracking-wider font-bold text-blue-400 bg-blue-950 px-2 py-0.5 rounded border border-blue-800">1-Click Simple Guide</span>
-              <h3 class="text-base sm:text-lg font-bold text-white mt-0.5">What is Flutter, Dart &amp; Cross-Platform?</h3>
-            </div>
-          </div>
-          <button onclick="toggleFlutterExplainerModal()" class="p-2 rounded-xl bg-gray-800 hover:bg-gray-700 text-gray-300 hover:text-white transition-colors" aria-label="Close modal">
-            <i data-lucide="x" class="w-5 h-5"></i>
-          </button>
-        </div>
-
-        <!-- Body: Short, Simple & Crystal Clear -->
-        <div class="p-5 sm:p-6 overflow-y-auto space-y-4 text-xs sm:text-sm text-gray-300 leading-relaxed">
-          
-          <!-- Concept 1: Flutter -->
-          <div class="p-4 rounded-xl bg-blue-950/30 border border-blue-800/40">
-            <div class="flex items-center space-x-2 font-bold text-white mb-1.5">
-              <span class="text-base">💙</span>
-              <span class="text-sm font-bold text-blue-400">1. What is Flutter?</span>
-              <span class="text-[10px] bg-blue-950 text-blue-300 px-2 py-0.5 rounded border border-blue-800">Google's App Toolkit</span>
-            </div>
-            <p class="text-gray-300 text-xs sm:text-sm leading-relaxed">
-              <strong>Flutter</strong> is an open-source software toolkit created by <strong>Google</strong>. It allows a developer to write a mobile application <em>once</em> and run it natively on <strong>both Android phones and Apple iPhones</strong> without having to build two separate apps.
-            </p>
-          </div>
-
-          <!-- Concept 2: Dart -->
-          <div class="p-4 rounded-xl bg-emerald-950/30 border border-emerald-800/40">
-            <div class="flex items-center space-x-2 font-bold text-white mb-1.5">
-              <span class="text-base">⚡</span>
-              <span class="text-sm font-bold text-emerald-400">2. What is Dart?</span>
-              <span class="text-[10px] bg-emerald-950 text-emerald-300 px-2 py-0.5 rounded border border-emerald-800">The High-Speed Language</span>
-            </div>
-            <p class="text-gray-300 text-xs sm:text-sm leading-relaxed">
-              <strong>Dart</strong> is the modern programming language (also created by Google) that Flutter apps are written in. Unlike web wrappers that freeze or lag, Dart compiles directly into <strong>native machine code</strong> for silky-smooth <strong>60fps speed</strong> and instant touch response.
-            </p>
-          </div>
-
-          <!-- Concept 3: Cross-Platform -->
-          <div class="p-4 rounded-xl bg-purple-950/30 border border-purple-800/40">
-            <div class="flex items-center space-x-2 font-bold text-white mb-1.5">
-              <span class="text-base">📱</span>
-              <span class="text-sm font-bold text-purple-400">3. What is Cross-Platform?</span>
-              <span class="text-[10px] bg-purple-950 text-purple-300 px-2 py-0.5 rounded border border-purple-800">1 Codebase = 2 Apps</span>
-            </div>
-            <p class="text-gray-300 text-xs sm:text-sm leading-relaxed">
-              Traditionally, businesses had to hire <em>two</em> developers: one for Android and another for iOS. <strong>Cross-platform</strong> means you build <strong>one project that works on both platforms</strong>.
-            </p>
-          </div>
-
-          <!-- Why it matters for your business (ROI) -->
-          <div class="p-4 rounded-xl bg-gradient-to-r from-dark-800 to-gray-900 border border-gray-700">
-            <h4 class="font-bold text-white text-xs sm:text-sm mb-2 flex items-center space-x-1.5">
-              <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-400"></i>
-              <span>Why This Saves You Big Money:</span>
-            </h4>
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">
-              <div class="flex items-center space-x-2 bg-gray-950/60 p-2.5 rounded-lg border border-gray-800">
-                <span class="text-emerald-400 font-bold">💰 50% Lower Cost:</span>
-                <span>One build budget instead of two.</span>
-              </div>
-              <div class="flex items-center space-x-2 bg-gray-950/60 p-2.5 rounded-lg border border-gray-800">
-                <span class="text-blue-400 font-bold">⏱️ 2x Faster Delivery:</span>
-                <span>Ready to deploy in days.</span>
-              </div>
-              <div class="flex items-center space-x-2 bg-gray-950/60 p-2.5 rounded-lg border border-gray-800">
-                <span class="text-amber-400 font-bold">📴 100% Offline:</span>
-                <span>Runs smoothly without internet.</span>
-              </div>
-              <div class="flex items-center space-x-2 bg-gray-950/60 p-2.5 rounded-lg border border-gray-800">
-                <span class="text-purple-400 font-bold">🔒 You Own The Code:</span>
-                <span>₹0 monthly user license rent.</span>
-              </div>
-            </div>
-          </div>
-
-        </div>
-
-        <!-- Footer -->
-        <div class="p-4 bg-dark-900 border-t border-gray-800 flex items-center justify-between">
-          <span class="text-xs text-gray-400">Built for wholesale, field reps &amp; logistics in Hyderabad.</span>
-          <button onclick="toggleFlutterExplainerModal()" class="px-4 py-2 rounded-lg bg-blue-500 hover:bg-blue-400 text-black font-bold text-xs shadow-md transition-all">
-            Got It! Close
-          </button>
-        </div>
-
-      </div>
-    </div>
-  </div>
-
   <!-- Hero Section -->
   <section class="relative pt-7 pb-10 sm:pt-10 sm:pb-12 overflow-hidden">
     <!-- Glow effects -->
@@ -759,10 +658,6 @@
           <span class="text-gray-500">&bull;</span>
           <span class="text-emerald-400 font-semibold">Zero Monthly Rent</span>
         </div>
-        <button onclick="toggleFlutterExplainerModal()" class="inline-flex items-center space-x-1.5 px-3 py-1.5 rounded-full bg-blue-500/10 hover:bg-blue-500/20 text-blue-300 border border-blue-400/40 text-xs font-semibold transition-all shadow-sm active:scale-95 cursor-pointer" title="Click for 30-second simple explanation">
-          <i data-lucide="help-circle" class="w-3.5 h-3.5 text-blue-400"></i>
-          <span>What is Flutter &amp; Dart 3? (30s Guide)</span>
-        </button>
         <a href="#client-tour" class="inline-flex items-center space-x-1.5 px-3 py-1.5 rounded-full bg-emerald-500/10 hover:bg-emerald-500/20 text-emerald-300 border border-emerald-400/40 text-xs font-semibold transition-all shadow-sm" title="See live client websites & custom apps">
           <i data-lucide="compass" class="w-3.5 h-3.5 text-brand-400"></i>
           <span>Client Tour: Live Sites &amp; Apps</span>
@@ -2074,10 +1969,6 @@
               <h3 class="text-lg sm:text-xl font-bold text-white mt-1">10. Flutter &amp; Dart 3 Mobile Apps for B2B Wholesale Garments</h3>
             </div>
           </div>
-          <button onclick="toggleFlutterExplainerModal()" class="px-3.5 py-2 rounded-xl text-xs font-bold bg-blue-500/10 hover:bg-blue-500/20 text-blue-300 border border-blue-400/40 transition-all flex items-center space-x-1.5 shadow-sm active:scale-95">
-            <i data-lucide="help-circle" class="w-4 h-4 text-blue-400"></i>
-            <span>What is Flutter &amp; Dart 3? (30s Guide)</span>
-          </button>
         </div>
 
         <!-- Practical Business Context: Garments & Textiles Wholesale -->
@@ -3496,20 +3387,6 @@
       document.getElementById('roi-monthly-label').textContent = `₹${fmtMonthly} / month`;
       document.getElementById('roi-3yr-saved').textContent = `₹${fmt3Yr} Saved`;
       document.getElementById('roi-wa-cta').href = `https://wa.me/917065915814?text=${encodeURIComponent('Hi Manower Labs, I want to save ₹' + fmtMonthly + '/month (₹' + fmt3Yr + ' over 3 years) with a one-time custom system.')}`;
-    }
-
-    // 1-Click Flutter & Dart Short Explainer Modal Toggle
-    function toggleFlutterExplainerModal() {
-      const modal = document.getElementById('flutter-explainer-modal');
-      const isHidden = modal.classList.contains('hidden');
-      if (isHidden) {
-        modal.classList.remove('hidden');
-        document.body.style.overflow = 'hidden';
-      } else {
-        modal.classList.add('hidden');
-        document.body.style.overflow = '';
-      }
-      lucide.createIcons();
     }
 
     function toggleVectorSearchModal() {
