@@ -352,7 +352,8 @@
         </a>
 
         <!-- Desktop Menu -->
-        <div class="hidden lg:flex items-center space-x-4 xl:space-x-6 text-xs xl:text-sm font-medium text-gray-300 whitespace-nowrap">
+        <div class="hidden lg:flex items-center space-x-3.5 xl:space-x-5 text-xs xl:text-sm font-medium text-gray-300 whitespace-nowrap">
+          <a href="#client-tour" class="text-brand-400 hover:text-brand-300 font-semibold transition-colors">Client Tour</a>
           <a href="#services" class="hover:text-brand-500 transition-colors">Solutions</a>
           <a href="#card-mobile-apps" class="hover:text-brand-500 transition-colors">Flutter Apps</a>
           <a href="#demos" class="hover:text-brand-500 transition-colors">Live Demos</a>
@@ -557,8 +558,11 @@
           </div>
         </div>
 
-        <div class="pt-4 border-t border-gray-800 flex items-center justify-between text-xs text-gray-400">
-          <span>Tip: Click any card to automatically jump to its section below and open its interactive sandbox.</span>
+        <div class="pt-4 border-t border-gray-800 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-xs text-gray-400">
+          <button onclick="fetchSolutionDetails('client-tour')" class="inline-flex items-center space-x-2 px-3.5 py-2 rounded-xl bg-emerald-950/80 hover:bg-emerald-900 text-emerald-300 border border-emerald-600/50 font-bold transition-all">
+            <i data-lucide="compass" class="w-4 h-4 text-brand-400"></i>
+            <span>Take Guided Client Tour (lagnamindia.com, atselection.in &amp; Apps) &rarr;</span>
+          </button>
           <button onclick="toggleQuickDrawer()" class="text-brand-400 hover:underline font-semibold">Close Drawer</button>
         </div>
       </div>
@@ -754,6 +758,10 @@
           <i data-lucide="help-circle" class="w-3.5 h-3.5 text-blue-400"></i>
           <span>What is Flutter &amp; Dart 3? (30s Guide)</span>
         </button>
+        <a href="#client-tour" class="inline-flex items-center space-x-1.5 px-3 py-1.5 rounded-full bg-emerald-500/10 hover:bg-emerald-500/20 text-emerald-300 border border-emerald-400/40 text-xs font-semibold transition-all shadow-sm" title="See live client websites & custom apps">
+          <i data-lucide="compass" class="w-3.5 h-3.5 text-brand-400"></i>
+          <span>Client Tour: Live Sites &amp; Apps</span>
+        </a>
       </div>
 
       <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-white max-w-4xl mx-auto leading-tight">
@@ -919,6 +927,226 @@
               <button onclick="fetchSolutionDetails('mobileapp')" class="font-bold text-blue-400 hover:text-blue-300">Explore App &rarr;</button>
               <a href="https://wa.me/917065915814?text=Hi%20Manower%20Labs,%20I%20want%20a%20Flutter%20mobile%20app%20for%20my%20wholesale%20business." target="_blank" rel="noopener" class="text-gray-300 hover:text-white font-semibold">Build My App</a>
             </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Client Tour: Live Websites & Custom Apps Showcase -->
+  <section id="client-tour" class="py-9 sm:py-12 bg-gradient-to-b from-dark-900 via-emerald-950/15 to-dark-900 border-t border-gray-800/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-6">
+        <div>
+          <span class="text-xs uppercase font-bold tracking-wider text-brand-400 bg-brand-500/10 px-3 py-1 rounded-full border border-brand-500/30">Interactive Client Tour &bull; Verified Live Work</span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-white tracking-tight mt-2">Tour Real Websites &amp; Custom Apps Built for Clients</h2>
+          <p class="text-gray-400 text-xs sm:text-sm mt-1.5 max-w-2xl">Walk through live showrooms, wholesale portals, and custom business apps already serving buyers across Charminar, Banjara Hills &amp; Hyderabad.</p>
+        </div>
+        <div class="flex items-center gap-2 shrink-0">
+          <button onclick="prevTourStep()" class="px-3 py-2 rounded-xl bg-gray-800 hover:bg-gray-700 text-gray-200 border border-gray-700 text-xs font-semibold flex items-center space-x-1 transition-all">
+            <i data-lucide="arrow-left" class="w-3.5 h-3.5"></i>
+            <span>Prev</span>
+          </button>
+          <span id="tour-step-counter" class="text-xs font-mono font-bold text-brand-400 bg-emerald-950/80 px-2.5 py-1.5 rounded-lg border border-emerald-800/60">Stop 1 / 4</span>
+          <button onclick="nextTourStep()" class="px-3.5 py-2 rounded-xl bg-brand-500 hover:bg-brand-400 text-black text-xs font-bold flex items-center space-x-1 shadow transition-all">
+            <span>Next Tour Stop</span>
+            <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Tour Step Pills -->
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-2.5 mb-5" id="tour-step-tabs">
+        <button onclick="setTourStep(0)" id="tour-tab-0" class="text-left p-3 rounded-xl bg-emerald-950/70 border border-brand-500/70 text-white transition-all shadow-md">
+          <div class="text-[10px] font-mono uppercase text-brand-400 font-bold">Stop 01 &bull; Luxury Web</div>
+          <div class="text-xs sm:text-sm font-bold truncate mt-0.5">lagnamindia.com</div>
+        </button>
+        <button onclick="setTourStep(1)" id="tour-tab-1" class="text-left p-3 rounded-xl bg-gray-900/80 border border-gray-800 hover:border-gray-600 text-gray-300 transition-all">
+          <div class="text-[10px] font-mono uppercase text-blue-400 font-bold">Stop 02 &bull; Wholesale Web</div>
+          <div class="text-xs sm:text-sm font-bold truncate mt-0.5">atselection.in</div>
+        </button>
+        <button onclick="setTourStep(2)" id="tour-tab-2" class="text-left p-3 rounded-xl bg-gray-900/80 border border-gray-800 hover:border-gray-600 text-gray-300 transition-all">
+          <div class="text-[10px] font-mono uppercase text-amber-400 font-bold">Stop 03 &bull; Custom Web App</div>
+          <div class="text-xs sm:text-sm font-bold truncate mt-0.5">Tailor &amp; Cutter System</div>
+        </button>
+        <button onclick="setTourStep(3)" id="tour-tab-3" class="text-left p-3 rounded-xl bg-gray-900/80 border border-gray-800 hover:border-gray-600 text-gray-300 transition-all">
+          <div class="text-[10px] font-mono uppercase text-purple-400 font-bold">Stop 04 &bull; Flutter 3 App</div>
+          <div class="text-xs sm:text-sm font-bold truncate mt-0.5">B2B Garment Mobile App</div>
+        </button>
+      </div>
+
+      <!-- Interactive Guided Tour Stage Card -->
+      <div class="glass-card rounded-2xl p-4 sm:p-6 border border-brand-500/40 glow-green mb-6">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-center">
+          <!-- Left: Browser / App Visual Frame -->
+          <div class="lg:col-span-5 bg-dark-900 rounded-xl border border-gray-700/80 overflow-hidden shadow-xl">
+            <div class="bg-gray-800/90 px-3 py-2 flex items-center justify-between border-b border-gray-700 gap-2">
+              <div class="flex items-center space-x-1.5 shrink-0">
+                <span class="w-2.5 h-2.5 rounded-full bg-rose-500/80"></span>
+                <span class="w-2.5 h-2.5 rounded-full bg-amber-500/80"></span>
+                <span class="w-2.5 h-2.5 rounded-full bg-emerald-500/80"></span>
+              </div>
+              <span id="tour-preview-url" class="text-[11px] font-mono text-emerald-300 bg-dark-900/90 px-2.5 py-0.5 rounded border border-gray-700 truncate">https://lagnamindia.com/</span>
+              <span id="tour-preview-mode" class="text-[10px] font-mono uppercase text-gray-400 shrink-0">Live Site</span>
+            </div>
+            <div class="p-4 sm:p-5 space-y-3 bg-gradient-to-br from-dark-900 via-gray-900 to-emerald-950/30">
+              <div class="flex items-center justify-between gap-2">
+                <span id="tour-preview-loc" class="text-[11px] font-semibold text-amber-300 bg-amber-950/70 px-2 py-0.5 rounded border border-amber-700/50">Banjara Hills, Hyderabad</span>
+                <span id="tour-preview-stack" class="text-[10px] font-mono text-gray-300 bg-gray-800 px-2 py-0.5 rounded border border-gray-700">Vercel &bull; Local SEO</span>
+              </div>
+              <h4 id="tour-preview-brand" class="text-base sm:text-lg font-extrabold text-white leading-snug">LAGNAM Hyderabad &mdash; Groom Sherwani &amp; Bridal Couture</h4>
+              <ul id="tour-preview-bullets" class="space-y-1.5 text-xs text-gray-300">
+                <li class="flex items-start space-x-2"><span class="text-brand-400 font-bold">&check;</span><span>Haute couture lookbook showcasing sherwanis &amp; engagement lehengas</span></li>
+                <li class="flex items-start space-x-2"><span class="text-brand-400 font-bold">&check;</span><span>Road No. 12 Banjara Hills local Google SEO &amp; Maps visibility</span></li>
+                <li class="flex items-start space-x-2"><span class="text-brand-400 font-bold">&check;</span><span>1-tap WhatsApp private studio trial &amp; master draper booking</span></li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Right: Problem -> Built -> Outcome & Actions -->
+          <div class="lg:col-span-7 space-y-3.5">
+            <div class="flex flex-wrap items-center gap-2">
+              <span id="tour-detail-tag" class="text-[11px] font-mono font-bold uppercase px-2.5 py-0.5 rounded bg-brand-500/15 text-brand-400 border border-brand-500/30">Luxury Showroom Website</span>
+              <span class="text-xs text-gray-400">Built &amp; shipped by Md Manower Hussain</span>
+            </div>
+            <h3 id="tour-detail-title" class="text-lg sm:text-2xl font-extrabold text-white leading-tight">Royal Wedding Showroom Turned Into a Direct WhatsApp Booking Engine</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
+              <div class="p-3 rounded-xl bg-gray-900/90 border border-gray-800">
+                <div class="text-[10px] font-bold uppercase text-rose-400 mb-1">Business Challenge</div>
+                <p id="tour-detail-problem" class="text-gray-300 leading-relaxed">Showroom buyers had no fast online way to browse signature bridal couture or book private studio fittings in Banjara Hills.</p>
+              </div>
+              <div class="p-3 rounded-xl bg-emerald-950/35 border border-emerald-800/50">
+                <div class="text-[10px] font-bold uppercase text-emerald-400 mb-1">Live Sales Outcome</div>
+                <p id="tour-detail-result" class="text-gray-200 leading-relaxed">0.2s mobile showcase ranking for local Banjara Hills wedding searches with direct WhatsApp fitting inquiries.</p>
+              </div>
+            </div>
+            <div class="flex flex-wrap items-center gap-2.5 pt-1">
+              <a id="tour-primary-link" href="https://lagnamindia.com/" target="_blank" rel="noopener" class="inline-flex items-center space-x-2 px-4 py-2.5 rounded-xl bg-white hover:bg-gray-200 text-black font-bold text-xs shadow transition-all">
+                <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+                <span id="tour-primary-label">Visit Live Website: lagnamindia.com</span>
+              </a>
+              <a id="tour-wa-link" href="https://wa.me/917065915814?text=Hi%20Manower%20Labs,%20I%20toured%20lagnamindia.com%20and%20want%20a%20modern%20website%20like%20this%20for%20my%20business." target="_blank" rel="noopener" class="inline-flex items-center space-x-2 px-4 py-2.5 rounded-xl bg-brand-500 hover:bg-brand-600 text-black font-bold text-xs shadow transition-all">
+                <i data-lucide="message-square" class="w-3.5 h-3.5"></i>
+                <span>Build Similar System for Me</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Complete Modern Websites & Custom Apps Portfolio Grid -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+        <!-- Site 1: lagnamindia.com -->
+        <div class="glass-card p-4 rounded-2xl border border-amber-500/30 hover:border-amber-400/60 transition-all flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <span class="text-[10px] font-mono font-bold px-2 py-0.5 rounded bg-amber-950 text-amber-300 border border-amber-700/60">MODERN WEBSITE</span>
+              <span class="text-[11px] text-gray-400">Banjara Hills</span>
+            </div>
+            <h3 class="text-base font-bold text-white">lagnamindia.com</h3>
+            <p class="text-xs text-gray-300 mt-1 leading-relaxed">Royal wedding menswear &amp; bridal couture showcase with studio fitting WhatsApp funnel.</p>
+          </div>
+          <div class="mt-3 pt-2.5 border-t border-gray-800 flex items-center justify-between text-xs">
+            <a href="https://lagnamindia.com/" target="_blank" rel="noopener" class="font-bold text-amber-400 hover:text-amber-300 inline-flex items-center space-x-1">
+              <span>Open Live Site</span>
+              <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+            </a>
+            <button onclick="setTourStep(0)" class="text-gray-400 hover:text-white font-semibold">Inspect in Tour</button>
+          </div>
+        </div>
+
+        <!-- Site 2: atselection.in -->
+        <div class="glass-card p-4 rounded-2xl border border-blue-500/30 hover:border-blue-400/60 transition-all flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <span class="text-[10px] font-mono font-bold px-2 py-0.5 rounded bg-blue-950 text-blue-300 border border-blue-700/60">WHOLESALE WEB</span>
+              <span class="text-[11px] text-gray-400">Dewan Devdi &bull; Charminar</span>
+            </div>
+            <h3 class="text-base font-bold text-white">atselection.in</h3>
+            <p class="text-xs text-gray-300 mt-1 leading-relaxed">Wholesale Bombay Frocks &amp; readymade garments digital lookbook with 184+ review trust proof.</p>
+          </div>
+          <div class="mt-3 pt-2.5 border-t border-gray-800 flex items-center justify-between text-xs">
+            <a href="https://www.atselection.in/" target="_blank" rel="noopener" class="font-bold text-blue-400 hover:text-blue-300 inline-flex items-center space-x-1">
+              <span>Open Live Site</span>
+              <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+            </a>
+            <button onclick="setTourStep(1)" class="text-gray-400 hover:text-white font-semibold">Inspect in Tour</button>
+          </div>
+        </div>
+
+        <!-- Site 3: jd-enterprises.vercel.app -->
+        <div class="glass-card p-4 rounded-2xl border border-emerald-500/30 hover:border-emerald-400/60 transition-all flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <span class="text-[10px] font-mono font-bold px-2 py-0.5 rounded bg-emerald-950 text-emerald-300 border border-emerald-700/60">WHOLESALE CATALOG</span>
+              <span class="text-[11px] text-gray-400">Charminar Hub</span>
+            </div>
+            <h3 class="text-base font-bold text-white">jd-enterprises.vercel.app</h3>
+            <p class="text-xs text-gray-300 mt-1 leading-relaxed">Wholesale kids wear, fancy frocks &amp; ethnic catalog built for Pan-India lorry dispatch buyers.</p>
+          </div>
+          <div class="mt-3 pt-2.5 border-t border-gray-800 flex items-center justify-between text-xs">
+            <a href="https://jd-enterprises.vercel.app/" target="_blank" rel="noopener" class="font-bold text-emerald-400 hover:text-emerald-300 inline-flex items-center space-x-1">
+              <span>Open Live Site</span>
+              <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+            </a>
+            <a href="https://wa.me/917065915814?text=Hi%20Manower%20Labs,%20I%20want%20a%20wholesale%20catalog%20website%20like%20jd-enterprises." target="_blank" rel="noopener" class="text-gray-400 hover:text-white font-semibold">Want Similar &rarr;</a>
+          </div>
+        </div>
+
+        <!-- Site 4: maqdoom-brothers-website.vercel.app -->
+        <div class="glass-card p-4 rounded-2xl border border-rose-500/30 hover:border-rose-400/60 transition-all flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <span class="text-[10px] font-mono font-bold px-2 py-0.5 rounded bg-rose-950 text-rose-300 border border-rose-700/60">HERITAGE BESPOKE</span>
+              <span class="text-[11px] text-gray-400">Pathergatti &bull; Charminar</span>
+            </div>
+            <h3 class="text-base font-bold text-white">Maqdoom Bros (Est. 1895)</h3>
+            <p class="text-xs text-gray-300 mt-1 leading-relaxed">Heritage menswear site featuring curated sherwani collections, transparent pricing &amp; size estimator.</p>
+          </div>
+          <div class="mt-3 pt-2.5 border-t border-gray-800 flex items-center justify-between text-xs">
+            <a href="https://maqdoom-brothers-website.vercel.app/" target="_blank" rel="noopener" class="font-bold text-rose-400 hover:text-rose-300 inline-flex items-center space-x-1">
+              <span>Open Live Site</span>
+              <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+            </a>
+            <a href="https://wa.me/917065915814?text=Hi%20Manower%20Labs,%20I%20want%20a%20heritage%20or%20boutique%20website%20for%20my%20store." target="_blank" rel="noopener" class="text-gray-400 hover:text-white font-semibold">Want Similar &rarr;</a>
+          </div>
+        </div>
+
+        <!-- Custom App 5: Tailor Billing & Wi-Fi Cutter App -->
+        <div class="glass-card p-4 rounded-2xl border border-amber-500/40 hover:border-amber-400 transition-all flex flex-col justify-between bg-gradient-to-b from-dark-800 to-amber-950/15">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <span class="text-[10px] font-mono font-bold px-2 py-0.5 rounded bg-amber-950 text-amber-300 border border-amber-700/60">CUSTOM WEB APP</span>
+              <span class="text-[11px] text-gray-400">Offline + Shop Wi-Fi</span>
+            </div>
+            <h3 class="text-base font-bold text-white">Tailor Billing &amp; Cutter Phone App</h3>
+            <p class="text-xs text-gray-300 mt-1 leading-relaxed">4-in-1 printable barcode alteration slips + live cutting master mobile app running locally.</p>
+          </div>
+          <div class="mt-3 pt-2.5 border-t border-gray-800 flex items-center justify-between text-xs">
+            <a href="alteration/index.html" target="_blank" rel="noopener" class="font-bold text-amber-400 hover:text-amber-300 inline-flex items-center space-x-1">
+              <span>Open Live App</span>
+              <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+            </a>
+            <a href="alteration/mobile_app.html" target="_blank" rel="noopener" class="text-gray-300 hover:text-white font-semibold">Cutter Mobile &rarr;</a>
+          </div>
+        </div>
+
+        <!-- Custom App 6: Flutter 3 & Dart 3 Mobile App -->
+        <div class="glass-card p-4 rounded-2xl border border-purple-500/40 hover:border-purple-400 transition-all flex flex-col justify-between bg-gradient-to-b from-dark-800 to-blue-950/20">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <span class="text-[10px] font-mono font-bold px-2 py-0.5 rounded bg-purple-950 text-purple-300 border border-purple-700/60">CUSTOM MOBILE APP</span>
+              <span class="text-[11px] text-gray-400">Flutter 3 &bull; Dart 3</span>
+            </div>
+            <h3 class="text-base font-bold text-white">B2B Garment &amp; Field Sales App</h3>
+            <p class="text-xs text-gray-300 mt-1 leading-relaxed">Android &amp; iOS single codebase for M-L-XL size-set booking, offline SQLite khata &amp; dispatch LR QR.</p>
+          </div>
+          <div class="mt-3 pt-2.5 border-t border-gray-800 flex items-center justify-between text-xs">
+            <button onclick="setTourStep(3)" class="font-bold text-purple-400 hover:text-purple-300 inline-flex items-center space-x-1">
+              <span>Tour App Features</span>
+              <i data-lucide="compass" class="w-3.5 h-3.5"></i>
+            </button>
+            <a href="#card-mobile-apps" class="text-gray-300 hover:text-white font-semibold">Full Specs &rarr;</a>
           </div>
         </div>
       </div>
@@ -1328,144 +1556,45 @@
           </div>
         </div>
 
-        <!-- Mobile Comparison Cards (Clean stacked view on phones) -->
-    <div class="md:hidden space-y-3.5">
-      <!-- Mobile Row 1: Pricing Model -->
-      <div class="glass-card rounded-2xl p-4 border border-gray-800 space-y-2.5">
-        <div class="text-xs font-bold uppercase tracking-wider text-gray-400">Pricing Model</div>
-        <div class="p-3 rounded-xl bg-brand-500/10 border border-brand-500/30">
-          <div class="text-[11px] font-bold text-brand-400">Manower Labs (Direct 1-on-1)</div>
-          <div class="text-sm font-bold text-emerald-400 mt-0.5">₹0 Recurring — One-time build, 100% yours</div>
-        </div>
-        <div class="grid grid-cols-2 gap-2 text-xs">
-          <div class="p-2.5 rounded-lg bg-gray-900/80 border border-gray-800">
-            <div class="text-[10px] text-gray-400 uppercase font-semibold">Off-the-shelf SaaS</div>
-            <div class="text-red-400 mt-0.5">₹3,000–₹15,000 / mo</div>
-          </div>
-          <div class="p-2.5 rounded-lg bg-gray-900/80 border border-gray-800">
-            <div class="text-[10px] text-gray-400 uppercase font-semibold">Agencies / Juniors</div>
-            <div class="text-gray-300 mt-0.5">Unclear billing surprises</div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Mobile Row 2: Communication & Lead -->
-      <div class="glass-card rounded-2xl p-4 border border-gray-800 space-y-2.5">
-        <div class="text-xs font-bold uppercase tracking-wider text-gray-400">Communication &amp; Lead</div>
-        <div class="p-3 rounded-xl bg-brand-500/10 border border-brand-500/30">
-          <div class="text-[11px] font-bold text-brand-400">Manower Labs (Direct 1-on-1)</div>
-          <div class="text-sm font-bold text-emerald-400 mt-0.5">Direct 1-on-1 with Senior Engineer Md Manower Hussain</div>
-        </div>
-        <div class="grid grid-cols-2 gap-2 text-xs">
-          <div class="p-2.5 rounded-lg bg-gray-900/80 border border-gray-800">
-            <div class="text-[10px] text-gray-400 uppercase font-semibold">Off-the-shelf SaaS</div>
-            <div class="text-gray-300 mt-0.5">Automated helpdesk bots</div>
-          </div>
-          <div class="p-2.5 rounded-lg bg-gray-900/80 border border-gray-800">
-            <div class="text-[10px] text-gray-400 uppercase font-semibold">Agencies / Juniors</div>
-            <div class="text-amber-400 mt-0.5">Middlemen &amp; junior handlers</div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Mobile Row 3: Data Privacy -->
-      <div class="glass-card rounded-2xl p-4 border border-gray-800 space-y-2.5">
-        <div class="text-xs font-bold uppercase tracking-wider text-gray-400">Data Privacy</div>
-        <div class="p-3 rounded-xl bg-brand-500/10 border border-brand-500/30">
-          <div class="text-[11px] font-bold text-brand-400">Manower Labs (Direct 1-on-1)</div>
-          <div class="text-sm font-bold text-emerald-400 mt-0.5">100% Private on your own shop computer</div>
-        </div>
-        <div class="grid grid-cols-2 gap-2 text-xs">
-          <div class="p-2.5 rounded-lg bg-gray-900/80 border border-gray-800">
-            <div class="text-[10px] text-gray-400 uppercase font-semibold">Off-the-shelf SaaS</div>
-            <div class="text-red-400 mt-0.5">Locked on cloud servers</div>
-          </div>
-          <div class="p-2.5 rounded-lg bg-gray-900/80 border border-gray-800">
-            <div class="text-[10px] text-gray-400 uppercase font-semibold">Agencies / Juniors</div>
-            <div class="text-amber-400 mt-0.5">Uncontrolled cloud buckets</div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Mobile Row 4: Speed & Internet -->
-      <div class="glass-card rounded-2xl p-4 border border-gray-800 space-y-2.5">
-        <div class="text-xs font-bold uppercase tracking-wider text-gray-400">Speed &amp; Internet Reliance</div>
-        <div class="p-3 rounded-xl bg-brand-500/10 border border-brand-500/30">
-          <div class="text-[11px] font-bold text-brand-400">Manower Labs (Direct 1-on-1)</div>
-          <div class="text-sm font-bold text-emerald-400 mt-0.5">Instant (less than 1 sec) even with zero internet</div>
-        </div>
-        <div class="grid grid-cols-2 gap-2 text-xs">
-          <div class="p-2.5 rounded-lg bg-gray-900/80 border border-gray-800">
-            <div class="text-[10px] text-gray-400 uppercase font-semibold">Off-the-shelf SaaS</div>
-            <div class="text-amber-400 mt-0.5">Lags when internet is slow</div>
-          </div>
-          <div class="p-2.5 rounded-lg bg-gray-900/80 border border-gray-800">
-            <div class="text-[10px] text-gray-400 uppercase font-semibold">Agencies / Juniors</div>
-            <div class="text-gray-300 mt-0.5">Varies</div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Mobile Row 5: Delivery Timeline -->
-      <div class="glass-card rounded-2xl p-4 border border-gray-800 space-y-2.5">
-        <div class="text-xs font-bold uppercase tracking-wider text-gray-400">Delivery Timeline</div>
-        <div class="p-3 rounded-xl bg-brand-500/10 border border-brand-500/30">
-          <div class="text-[11px] font-bold text-brand-400">Manower Labs (Direct 1-on-1)</div>
-          <div class="text-sm font-bold text-emerald-400 mt-0.5">Working prototype running in 3&ndash;7 days</div>
-        </div>
-        <div class="grid grid-cols-2 gap-2 text-xs">
-          <div class="p-2.5 rounded-lg bg-gray-900/80 border border-gray-800">
-            <div class="text-[10px] text-gray-400 uppercase font-semibold">Off-the-shelf SaaS</div>
-            <div class="text-red-400 mt-0.5">Rigid generic forms</div>
-          </div>
-          <div class="p-2.5 rounded-lg bg-gray-900/80 border border-gray-800">
-            <div class="text-[10px] text-gray-400 uppercase font-semibold">Agencies / Juniors</div>
-            <div class="text-amber-400 mt-0.5">Weeks of endless meetings</div>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- Desktop Comparison Table -->
-    <div class="hidden md:block overflow-x-auto">
+        <div class="overflow-x-auto">
           <table class="w-full text-left text-xs text-gray-300">
             <thead class="bg-gray-800 text-gray-400 uppercase tracking-wider font-semibold border-b border-gray-700">
               <tr>
-                <th class="p-3">Store Name</th>
-                <th class="p-3">Location</th>
-                <th class="p-3">Category</th>
-                <th class="p-3">Outstanding Balance</th>
-                <th class="p-3">Action</th>
+                <th class="p-2.5 sm:p-3">Store Name</th>
+                <th class="p-2.5 sm:p-3">Location</th>
+                <th class="p-2.5 sm:p-3">Category</th>
+                <th class="p-2.5 sm:p-3">Outstanding Balance</th>
+                <th class="p-2.5 sm:p-3">Action</th>
               </tr>
             </thead>
             <tbody id="demo-customer-table" class="divide-y divide-gray-800">
               <tr class="hover:bg-gray-800/50">
-                <td class="p-3 font-semibold text-white">Metro Trends Garments</td>
-                <td class="p-3">Secunderabad</td>
-                <td class="p-3">Wholesale Retailer</td>
-                <td class="p-3 text-emerald-400 font-mono">₹0 (Clear)</td>
-                <td class="p-3"><button class="text-brand-500 hover:underline">View Ledger</button></td>
+                <td class="p-2.5 sm:p-3 font-semibold text-white">Metro Trends Garments</td>
+                <td class="p-2.5 sm:p-3">Secunderabad</td>
+                <td class="p-2.5 sm:p-3">Wholesale Retailer</td>
+                <td class="p-2.5 sm:p-3 text-emerald-400 font-mono">₹0 (Clear)</td>
+                <td class="p-2.5 sm:p-3"><button class="text-brand-500 hover:underline">View Ledger</button></td>
               </tr>
               <tr class="hover:bg-gray-800/50">
-                <td class="p-3 font-semibold text-white">Krishna Fashion Hub</td>
-                <td class="p-3">Kukatpally, Hyd</td>
-                <td class="p-3">Multi-Brand Outlet</td>
-                <td class="p-3 text-amber-400 font-mono">₹18,400 (Pending)</td>
-                <td class="p-3"><button class="text-brand-500 hover:underline">View Ledger</button></td>
+                <td class="p-2.5 sm:p-3 font-semibold text-white">Krishna Fashion Hub</td>
+                <td class="p-2.5 sm:p-3">Kukatpally, Hyd</td>
+                <td class="p-2.5 sm:p-3">Multi-Brand Outlet</td>
+                <td class="p-2.5 sm:p-3 text-amber-400 font-mono">₹18,400 (Pending)</td>
+                <td class="p-2.5 sm:p-3"><button class="text-brand-500 hover:underline">View Ledger</button></td>
               </tr>
               <tr class="hover:bg-gray-800/50">
-                <td class="p-3 font-semibold text-white">Apex Logistics &amp; Cargo</td>
-                <td class="p-3">Begum Bazar</td>
-                <td class="p-3">Transport Partner</td>
-                <td class="p-3 text-emerald-400 font-mono">₹0 (Clear)</td>
-                <td class="p-3"><button class="text-brand-500 hover:underline">View Ledger</button></td>
+                <td class="p-2.5 sm:p-3 font-semibold text-white">Apex Logistics &amp; Cargo</td>
+                <td class="p-2.5 sm:p-3">Begum Bazar</td>
+                <td class="p-2.5 sm:p-3">Transport Partner</td>
+                <td class="p-2.5 sm:p-3 text-emerald-400 font-mono">₹0 (Clear)</td>
+                <td class="p-2.5 sm:p-3"><button class="text-brand-500 hover:underline">View Ledger</button></td>
               </tr>
               <tr class="hover:bg-gray-800/50">
-                <td class="p-3 font-semibold text-white">Deccan Kids Wear</td>
-                <td class="p-3">Gachibowli</td>
-                <td class="p-3">Retail Shop</td>
-                <td class="p-3 text-emerald-400 font-mono">₹5,200 (Current)</td>
-                <td class="p-3"><button class="text-brand-500 hover:underline">View Ledger</button></td>
+                <td class="p-2.5 sm:p-3 font-semibold text-white">Deccan Kids Wear</td>
+                <td class="p-2.5 sm:p-3">Gachibowli</td>
+                <td class="p-2.5 sm:p-3">Retail Shop</td>
+                <td class="p-2.5 sm:p-3 text-emerald-400 font-mono">₹5,200 (Current)</td>
+                <td class="p-2.5 sm:p-3"><button class="text-brand-500 hover:underline">View Ledger</button></td>
               </tr>
             </tbody>
           </table>
@@ -1606,6 +1735,8 @@
             </a>
           </div>
         </div>
+      </div>
+    </div>
   </section>
 
   <!-- Core Solutions & Smart Systems Grid -->
@@ -3001,6 +3132,18 @@
           flutter: 1.0, dart: 1.0, gemini: 1.0, groq: 1.0, python: 1.0,
           api: 0.9, tunnel: 0.8, sync: 0.8, code: 0.9, tech: 0.9, stack: 0.9
         }
+      },
+      {
+        id: 'client-tour-work',
+        title: 'Client Tour: lagnamindia.com, atselection.in & Custom Apps',
+        category: 'Live Client Proof',
+        snippet: 'Guided interactive tour of shipped modern websites (lagnamindia.com luxury wedding couture, atselection.in wholesale garments, jd-enterprises, Maqdoom Bros) and custom Tailor & Flutter 3 business apps.',
+        anchor: '#client-tour',
+        vector: {
+          tour: 1.0, client: 1.0, portfolio: 1.0, work: 1.0, website: 1.0, modern: 0.9,
+          lagnam: 1.0, lagnamindia: 1.0, atselection: 1.0, jd: 0.9, maqdoom: 0.9,
+          custom: 0.9, app: 0.9, apps: 0.9, demo: 0.8, proof: 0.9, showroom: 0.8
+        }
       }
     ];
 
@@ -3060,9 +3203,150 @@
       'meta': ['ads', 'instagram', 'facebook', 'reels', 'marketing', 'campaign'],
       'ads': ['meta', 'youtube', 'campaign', 'paid', 'marketing', 'leads'],
       'video': ['youtube', 'shorts', 'reels', 'content', 'script'],
-      'content': ['creation', 'youtube', 'meta', 'reels', 'shorts', 'copy']
+      'content': ['creation', 'youtube', 'meta', 'reels', 'shorts', 'copy'],
+      'tour': ['client', 'portfolio', 'website', 'lagnamindia', 'atselection', 'custom', 'apps'],
+      'portfolio': ['tour', 'client', 'lagnamindia', 'atselection', 'website', 'proof'],
+      'lagnam': ['lagnamindia', 'tour', 'website', 'banjara_hills', 'client'],
+      'atselection': ['tour', 'website', 'wholesale', 'charminar', 'client'],
+      'website': ['tour', 'lagnamindia', 'atselection', 'vercel', 'hostinger', 'modern']
     };
 
+
+    // Interactive Client Tour Engine
+    const clientTourSteps = [
+      {
+        url: 'https://lagnamindia.com/',
+        mode: 'Live Site',
+        loc: 'Banjara Hills, Hyderabad',
+        stack: 'Vercel • Local SEO',
+        brand: 'LAGNAM Hyderabad — Groom Sherwani & Bridal Couture',
+        bullets: [
+          'Haute couture lookbook showcasing sherwanis & engagement lehengas',
+          'Road No. 12 Banjara Hills local Google SEO & Maps visibility',
+          '1-tap WhatsApp private studio trial & master draper booking'
+        ],
+        tag: 'Luxury Showroom Website',
+        title: 'Royal Wedding Showroom Turned Into a Direct WhatsApp Booking Engine',
+        problem: 'Showroom buyers had no fast online way to browse signature bridal couture or book private studio fittings in Banjara Hills.',
+        result: '0.2s mobile showcase ranking for local Banjara Hills wedding searches with direct WhatsApp fitting inquiries.',
+        primaryUrl: 'https://lagnamindia.com/',
+        primaryLabel: 'Visit Live Website: lagnamindia.com',
+        external: true,
+        waText: 'Hi Manower Labs, I toured lagnamindia.com and want a modern showroom website like this for my business.'
+      },
+      {
+        url: 'https://www.atselection.in/',
+        mode: 'Live Wholesale Site',
+        loc: 'Dewan Devdi, Charminar',
+        stack: 'Wholesale Lookbook • SEO',
+        brand: 'AT SELECTION — Wholesale Garments & Bombay Frocks',
+        bullets: [
+          'Digital wholesale catalog & lookbook for Bombay Frocks & Western sets',
+          'Warehouse showcase + 4.8 star trust badge (184+ verified reviews)',
+          'Direct WhatsApp wholesale trade inquiry funnel for Pan-India buyers'
+        ],
+        tag: 'B2B Wholesale Website',
+        title: 'Crowded Wholesale Stockroom Turned Into a 24/7 Digital Lookbook',
+        problem: 'Outstation retail shop buyers had to visit in person or request dozens of WhatsApp photos manually to check wholesale frock designs.',
+        result: '24/7 digital wholesale catalog on mobile bringing direct bulk garment orders across Hyderabad and India.',
+        primaryUrl: 'https://www.atselection.in/',
+        primaryLabel: 'Visit Live Website: atselection.in',
+        external: true,
+        waText: 'Hi Manower Labs, I toured atselection.in and want a wholesale catalog website like this for my shop.'
+      },
+      {
+        url: 'manowerlabs.com/alteration/',
+        mode: 'Custom Web App',
+        loc: 'Offline Shop PC + Wi-Fi',
+        stack: 'Localhost • Shop Wi-Fi PWA',
+        brand: 'Tailor & Boutique Alteration + Cutting Master App',
+        bullets: [
+          'Prints 4 barcode alteration slips on one A4 paper with zero sizing mix-ups',
+          'Cutting masters open exact chest/sleeve specs on phones over shop Wi-Fi',
+          '100% offline GST invoice counter & saved customer measurement history'
+        ],
+        tag: 'Custom Business Software',
+        title: 'Eliminates Paper Tailor Slips & Sizing Mistakes Across the Shop Floor',
+        problem: 'Handwritten alteration tags get lost and cutting masters keep walking back to the front desk to verify garment measurements.',
+        result: 'Instant barcode slips + zero-install cutter phone view running on shop Wi-Fi with zero monthly fees.',
+        primaryUrl: 'alteration/index.html',
+        primaryLabel: 'Launch Live Tailor App Sandbox',
+        external: true,
+        waText: 'Hi Manower Labs, I toured the Tailor & Alteration web app and want custom software for my shop.'
+      },
+      {
+        url: 'Flutter 3 • Dart 3 • SQLite + Firebase',
+        mode: 'Android & iOS App',
+        loc: 'Field Sales + Godown',
+        stack: 'Flutter 3 • Dart 3 • SQLite',
+        brand: 'B2B Garments & Distributors Mobile Application',
+        bullets: [
+          'S-M-L-XL size-set & 6/12-piece color bundle ordering inside 1 mobile app',
+          'Offline SQLite retailer udhar khata lookup in zero-signal wholesale gallis',
+          'Godown bale packing tags + lorry receipt (LR) QR photo Proof of Delivery'
+        ],
+        tag: 'Custom Mobile App (Flutter 3)',
+        title: '1 Native Codebase for Salesmen, Shop Counters & Delivery Drivers',
+        problem: 'Paper order books and poor cell signal inside wholesale markets slow down traveling sales reps and cause udhar disputes.',
+        result: '60fps Android & iOS app with instant offline booking, auto GST bills & full GitHub code ownership.',
+        primaryUrl: '#card-mobile-apps',
+        primaryLabel: 'View Full Flutter App Specs',
+        external: false,
+        waText: 'Hi Manower Labs, I toured the Flutter 3 B2B Garment mobile app and want an app for my business.'
+      }
+    ];
+
+    let activeTourIndex = 0;
+
+    function setTourStep(index) {
+      activeTourIndex = (index + clientTourSteps.length) % clientTourSteps.length;
+      const step = clientTourSteps[activeTourIndex];
+
+      document.getElementById('tour-step-counter').textContent = `Stop ${activeTourIndex + 1} / ${clientTourSteps.length}`;
+      document.getElementById('tour-preview-url').textContent = step.url;
+      document.getElementById('tour-preview-mode').textContent = step.mode;
+      document.getElementById('tour-preview-loc').textContent = step.loc;
+      document.getElementById('tour-preview-stack').textContent = step.stack;
+      document.getElementById('tour-preview-brand').textContent = step.brand;
+      document.getElementById('tour-preview-bullets').innerHTML = step.bullets
+        .map(b => `<li class="flex items-start space-x-2"><span class="text-brand-400 font-bold">&check;</span><span>${b}</span></li>`)
+        .join('');
+
+      document.getElementById('tour-detail-tag').textContent = step.tag;
+      document.getElementById('tour-detail-title').textContent = step.title;
+      document.getElementById('tour-detail-problem').textContent = step.problem;
+      document.getElementById('tour-detail-result').textContent = step.result;
+
+      const primaryLink = document.getElementById('tour-primary-link');
+      primaryLink.href = step.primaryUrl;
+      if (step.external) {
+        primaryLink.target = '_blank';
+        primaryLink.rel = 'noopener';
+      } else {
+        primaryLink.removeAttribute('target');
+        primaryLink.removeAttribute('rel');
+      }
+      document.getElementById('tour-primary-label').textContent = step.primaryLabel;
+      document.getElementById('tour-wa-link').href = `https://wa.me/917065915814?text=${encodeURIComponent(step.waText)}`;
+
+      for (let i = 0; i < clientTourSteps.length; i++) {
+        const tab = document.getElementById('tour-tab-' + i);
+        if (tab) {
+          tab.className = i === activeTourIndex
+            ? 'text-left p-3 rounded-xl bg-emerald-950/70 border border-brand-500/70 text-white transition-all shadow-md'
+            : 'text-left p-3 rounded-xl bg-gray-900/80 border border-gray-800 hover:border-gray-600 text-gray-300 transition-all';
+        }
+      }
+      lucide.createIcons();
+    }
+
+    function nextTourStep() {
+      setTourStep(activeTourIndex + 1);
+    }
+
+    function prevTourStep() {
+      setTourStep(activeTourIndex - 1);
+    }
 
     // 1-Click Flutter & Dart Short Explainer Modal Toggle
     function toggleFlutterExplainerModal() {

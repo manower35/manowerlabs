@@ -147,3 +147,13 @@ Answer Engines (Perplexity, ChatGPT Search, Claude, Google AI Overviews) can cit
 - **Offline + Real-Time Data (`SQLite Database`, `Firebase`)**: SQLite keeps shop counter billing instant (0.01s) with zero internet, while Firebase syncs live field-sales orders and driver POD photos.
 - **Private & Edge Infrastructure (`Localhost`, `Cloudflare`, `Vercel`, `Hostinger`)**: Localhost keeps margins private on your shop PC; Cloudflare Tunnels enable safe remote owner access; Vercel & Hostinger launch 0.2s websites that rank locally.
 - **Code Ownership (`Git`, `GitHub`)**: Full version-controlled backups and 100% client source code ownership forever.
+
+---
+
+## 7. Shipped Client Websites & Custom Business Apps (`#client-tour`)
+- **LAGNAM Hyderabad (`https://lagnamindia.com/`)**: Luxury wedding couture & groom sherwani website in Banjara Hills featuring haute couture lookbooks and direct WhatsApp studio fitting bookings.
+- **AT SELECTION (`https://www.atselection.in/`)**: Wholesale readymade garments & Bombay Frocks digital lookbook in Dewan Devdi, Charminar with Google Review trust badges and wholesale WhatsApp inquiries.
+- **J.D ENTERPRISES (`https://jd-enterprises.vercel.app/`)**: Wholesale kids wear & ethnic collections catalog in Dewan Devdi serving Pan-India lorry dispatch buyers.
+- **Maqdoom Bros Designers (`https://maqdoom-brothers-website.vercel.app/`)**: Royal Hyderabadi menswear & bespoke sherwani showcase (Est. 1895) in Pathergatti, Charminar.
+- **Tailor & Cutting Master Web App (`https://manowerlabs.com/alteration/`)**: Custom offline + shop-Wi-Fi web app with 4-in-1 barcode alteration slips and live cutter mobile screens.
+- **Flutter 3 & Dart 3 B2B Garments Mobile App (`https://manowerlabs.com/#card-mobile-apps`)**: Single-codebase Android & iOS field ordering, offline SQLite retailer *khata*, and godown LR tracking app.
